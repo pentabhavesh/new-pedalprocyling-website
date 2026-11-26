@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+  body { @apply bg-pedal-darkBg font-sans text-slate-100 antialiased; overflow-x: hidden; -webkit-tap-highlight-color: transparent; }
+  img, video { max-width: 100%; }
+  h1, h2, h3, h4 { @apply font-display; overflow-wrap: break-word; }
+  /* Grids default to ONE shrinkable column and their children may shrink below content width.
+     This stops cards/buttons from forcing the page wider than the phone screen. */
+  .grid { grid-template-columns: minmax(0, 1fr); }
+  .grid > *, .flex > .flex-1 { min-width: 0; }
+  html, body { max-width: 100%; }
+  html { overflow-x: clip; }
+  body { overflow-x: clip; }
+  ::selection { background: #2563eb; color: #fff; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+  }
+}
+
+@layer components {
+  .container-x { @apply mx-auto max-w-7xl px-4 sm:px-6 lg:px-8; }
+  .section { @apply py-14 sm:py-20 lg:py-24; }
+  .glass { @apply border border-white/10 bg-slate-900/60 backdrop-blur-xl; }
+  .card { @apply rounded-3xl border border-pedal-cardBorder bg-pedal-cardBg/80; }
+  .btn { @apply inline-flex min-h-[48px] items-center justify-center gap-2 rounded-2xl px-5 py-3.5 text-sm sm:px-6 font-bold transition-all duration-200 hover:-translate-y-0.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-sky-400; }
+  .btn-primary { @apply btn bg-gradient-to-r from-blue-600 to-sky-500 text-white shadow-xl shadow-blue-500/25 hover:from-blue-500 hover:to-sky-400; }
+  .btn-wa { @apply btn bg-emerald-600 text-white shadow-xl shadow-emerald-600/20 hover:bg-emerald-500; }
+  .btn-ghost { @apply btn border border-white/15 bg-white/5 text-white hover:bg-white/10; }
+  .field { @apply block min-h-[48px] w-full min-w-0 max-w-full rounded-xl border border-slate-700 bg-slate-900 px-4 py-3 text-base text-white sm:text-sm outline-none transition placeholder:text-slate-500 focus:border-sky-500 focus:ring-2 focus:ring-sky-500/20; }
+  .label { @apply mb-2 flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-slate-400; }
+  .gradient-text { @apply bg-gradient-to-r from-sky-300 via-sky-400 to-blue-500 bg-clip-text text-transparent; }
+}
+
+.no-scrollbar { scrollbar-width: none; -ms-overflow-style: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: #0B1120; }
+::-webkit-scrollbar-thumb { background: #334155; border-radius: 4px; }
+
+/* iOS Safari renders date/time inputs with their own sizing; normalise them */
+input[type='date'].field, input[type='time'].field { -webkit-appearance: none; appearance: none; text-align: left; }
+input[type='date'].field::-webkit-date-and-time-value, input[type='time'].field::-webkit-date-and-time-value { text-align: left; min-height: 1.5em; }
+
+/* Keep footer text clear of the floating buttons on phones */
+@media (max-width: 639px) { footer { padding-bottom: calc(5rem + env(safe-area-inset-bottom, 0px)); } }

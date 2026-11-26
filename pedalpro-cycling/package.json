@@ -1,0 +1,19 @@
+{
+  "name": "pedalpro-cycling",
+  "version": "2.0.0",
+  "private": true,
+  "description": "PedalPro Cycling - cycle rental & coaching website (React + Node/Express)",
+  "scripts": {
+    "setup": "node scripts/setup.js",
+    "dev": "concurrently -n API,WEB -c blue,green \"npm --prefix backend run dev\" \"npm --prefix frontend run dev\"",
+    "build": "npm --prefix frontend run build",
+    "start": "npm --prefix backend start",
+    "prod": "npm run build && npm start"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.1"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

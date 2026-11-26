@@ -1,0 +1,237 @@
+{
+  "_readme": "EDIT THIS FILE to change prices, phone numbers, text, FAQs and SEO keywords. Both the website and the Node server read it. Restart `npm run dev` / `npm start` (and re-run `npm run build` for production) after editing.",
+
+  "business": {
+    "name": "PedalPro Cycling",
+    "legalName": "PedalPro Cycling (Pedal Pro Cycling)",
+    "tagline": "Premium cycle rentals & cycling coaching at Worli Seaface, Mumbai",
+    "phone": "+919920455722",
+    "phoneDisplay": "+91 99204 55722",
+    "whatsapp": "919920455722",
+    "email": "pentabhavesh@gmail.com",
+    "instagram": "https://instagram.com/pedal_pro_cycling_",
+    "instagramHandle": "@pedal_pro_cycling_",
+    "address": {
+      "street": "Worli Seaface (Worli Promenade)",
+      "locality": "Mumbai",
+      "region": "Maharashtra",
+      "postalCode": "400018",
+      "country": "IN"
+    },
+    "geo": { "latitude": 19.0090, "longitude": 72.8125, "_note": "Approximate - replace with the exact pin from Google Maps for best local-SEO results." },
+    "mapsUrl": "https://maps.google.com/?q=Worli+Seaface+Mumbai",
+    "hours": { "opens": "05:00", "closes": "01:00", "display": "5:00 AM – 1:00 AM, every day" },
+    "fleetSize": "40+"
+  },
+
+  "keywords": [
+    "cycle on rent Worli",
+    "cycle rental Worli Seaface",
+    "Worli Promenade cycling",
+    "Worli Promenade cycle rental",
+    "Worli Seaface cycling",
+    "bicycle on rent Mumbai",
+    "cycle on rent near me",
+    "hourly cycle rental Mumbai",
+    "cycle hire Mumbai",
+    "gear cycle on rent Mumbai",
+    "non gear cycle on rent Mumbai",
+    "electric cycle on rent Mumbai",
+    "e-bike rental Mumbai",
+    "cycling coaching Mumbai",
+    "learn cycling Mumbai",
+    "cycling classes Worli",
+    "morning cycling Mumbai",
+    "sunrise cycling Worli",
+    "night cycling Mumbai",
+    "midnight cycling Mumbai",
+    "group cycling Mumbai",
+    "Marine Drive cycling",
+    "Pedal Pro Cycling",
+    "PedalPro Cycling Worli"
+  ],
+
+  "nearby": [
+    "Worli Seaface",
+    "Worli Promenade"
+  ],
+
+  "cycles": [
+    {
+      "id": "gear",
+      "path": "/gear-cycle-rental-worli",
+      "name": "Gear Cycle",
+      "navLabel": "Gear Cycles",
+      "badge": "Most Popular",
+      "price1": 300,
+      "price2": 500,
+      "h1": "Gear Cycle on Rent at Worli Seaface",
+      "tagline": "Multi-speed bicycles for fitness, speed and long coastal rides.",
+      "description": "Multi-speed geared bicycle for effortless climbing, faster cruising and longer distances along Worli Promenade and the Bandra-Worli Sea Link stretch.",
+      "intro": "Looking for a gear cycle on rent near Worli Promenade? Our multi-speed geared bicycles let you shift down for a relaxed cruise or up for a proper workout. They are the favourite with fitness riders, early-morning cyclists and anyone planning a long ride from Worli Seaface towards Haji Ali, Marine Drive or Bandra.",
+      "features": [
+        "Multi-speed geared bicycle - shift to match your pace",
+        "Disc brakes and verified ride-ready condition",
+        "Helmet and safety lock included",
+        "Pick-up directly at Worli Seaface"
+      ],
+      "idealFor": [
+        "Fitness and workout rides",
+        "Long-distance coastal rides",
+        "Experienced and regular cyclists",
+        "Sunrise and weekend group rides"
+      ],
+      "images": [
+        { "src": "/images/gear-cycle-sunset-worli-seaface.jpg", "alt": "Gear cycle on rent at Worli Seaface at sunset, Mumbai" },
+        { "src": "/images/worli-seaface-cycling-hero.jpg", "alt": "Geared mountain bicycle parked on the Worli Promenade sea wall" },
+        { "src": "/images/cycle-rental-customers-worli-seaface.jpg", "alt": "Riders with a white gear cycle rented from PedalPro Cycling, Worli" }
+      ],
+      "faqs": [
+        { "q": "What is the rent of a gear cycle at Worli Seaface?", "a": "A PedalPro gear cycle costs ₹{{price1}} for 1 hour and ₹{{price2}} for 2 hours. Helmet and lock are included." },
+        { "q": "Is a gear cycle better than a non-gear cycle?", "a": "Gear cycles let you change speed levels so long rides and slight inclines feel easier. If you want a relaxed, casual ride, a non-gear cycle is cheaper and just as enjoyable." },
+        { "q": "Can I take the gear cycle beyond Worli Seaface?", "a": "Yes, riders commonly ride towards Haji Ali, the Bandra-Worli Sea Link approach and Marine Drive. Please return the cycle on time and follow traffic rules." },
+        { "q": "How do I book a gear cycle?", "a": "Use the calculator on this page, pick Gear Cycle and your duration, then tap 'Enquire on WhatsApp'. We confirm availability instantly." }
+      ],
+      "keywords": ["gear cycle on rent Worli", "geared bicycle rental Mumbai", "Shimano gear cycle rental Mumbai", "fitness cycle on rent Mumbai", "road cycling Worli Seaface"]
+    },
+    {
+      "id": "nongear",
+      "path": "/non-gear-cycle-rental-worli",
+      "name": "Non-Gear Cycle",
+      "navLabel": "Non-Gear Cycles",
+      "badge": "Best for Casual Riders",
+      "price1": 250,
+      "price2": 350,
+      "h1": "Non-Gear Cycle on Rent at Worli Promenade",
+      "tagline": "Simple, smooth and budget-friendly - perfect for a relaxed seaface ride.",
+      "description": "Smooth, lightweight city cycle with no gears to think about. Ideal for relaxed cruising, families, friends and first-time renters along Worli Seaface.",
+      "intro": "A non-gear cycle is the easiest way to enjoy the Worli Promenade. There is nothing to adjust - just hop on and pedal along the sea. It is our most affordable option, great for friends, couples, families and anyone who just wants a breezy evening ride by the Arabian Sea.",
+      "features": [
+        "Easy, lightweight city cycle - no gear shifting",
+        "Comfortable seat and stable ride",
+        "Helmet and safety lock included",
+        "Pick-up directly at Worli Seaface"
+      ],
+      "idealFor": [
+        "Casual evening and sunset rides",
+        "Families, friends and couples",
+        "First-time and occasional riders",
+        "Budget-friendly group outings"
+      ],
+      "images": [
+        { "src": "/images/non-gear/non-gear1.jpeg"},
+        { "src": "/images/non-gear/non-gear2.jpeg"},
+        { "src": "/images/non-gear/non-gear3.jpeg"},
+        { "src": "/images/non-gear/non-gear4.jpeg"}
+      ],
+      "faqs": [
+        { "q": "What is the rent of a non-gear cycle at Worli Seaface?", "a": "A non-gear cycle costs ₹{{price1}} for 1 hour and ₹{{price2}} for 2 hours, with helmet and lock included." },
+        { "q": "Is a non-gear cycle good for beginners?", "a": "Yes. With no gears to manage it is the simplest option, perfect for beginners and relaxed rides. If you want to learn from scratch, check our cycling coaching page." },
+        { "q": "Can I rent multiple cycles for a group?", "a": "Absolutely. Set the quantity in the calculator and send your enquiry on WhatsApp - we will confirm availability for your group." },
+        { "q": "What documents are needed?", "a": "Please carry an original valid government ID (Aadhaar, Driving Licence or Passport) - a college ID is also accepted where applicable." }
+      ],
+      "keywords": ["non gear cycle on rent Worli", "cheap cycle on rent Mumbai", "cycle on rent for couples Mumbai", "family cycling Worli Seaface", "evening cycling Worli"]
+    },
+    {
+      "id": "ev",
+      "path": "/electric-cycle-rental-worli",
+      "name": "Electric Cycle (EV)",
+      "navLabel": "Electric Cycles",
+      "badge": "Effortless Rides",
+      "price1": 500,
+      "price2": 600,
+      "h1": "Electric Cycle on Rent at Worli Seaface",
+      "tagline": "Motor-assisted riding - go further, climb easier, arrive fresh.",
+      "description": "Electric (EV) cycle with motor assistance for effortless long rides, flyover approaches and sea-link stretches without the sweat.",
+      "intro": "Want to explore more of South Mumbai without getting tired? Our electric cycles give you motor assistance so you can cover longer distances along the Worli Promenade, towards the Bandra-Worli Sea Link or Haji Ali with minimal effort. The best way to ride for people who want comfort, speed and zero-fatigue fun.",
+      "features": [
+        "Electric motor assistance for easy, longer rides",
+        "Great for slopes, flyover approaches and headwinds",
+        "Helmet and safety lock included",
+        "Pick-up directly at Worli Seaface"
+      ],
+      "idealFor": [
+        "Long scenic rides without fatigue",
+        "Riders who want something new and fun",
+        "Beginners who want extra help",
+        "Photography and sightseeing trips"
+      ],
+      "images": [],
+      "faqs": [
+        { "q": "What is the rent of an electric cycle at Worli Seaface?", "a": "An electric (EV) cycle costs ₹{{price1}} for 1 hour and ₹{{price2}} for 2 hours. Helmet and lock are included." },
+        { "q": "Do I need a licence to ride an electric cycle?", "a": "You only need to carry an original government photo ID for verification at pick-up. Please ride responsibly and follow the rules on the promenade." },
+        { "q": "How is an electric cycle different from a gear cycle?", "a": "An electric cycle has a motor that assists your pedalling, so long rides need much less effort. A gear cycle is fully human-powered but lets you change resistance." },
+        { "q": "Are electric cycles always available?", "a": "Electric cycles are limited, so we recommend sending a WhatsApp enquiry with your date and time - we confirm availability right away." }
+      ],
+      "keywords": ["electric cycle on rent Worli", "EV cycle rental Mumbai", "e-bike hire Mumbai", "electric bicycle on rent Mumbai", "e-cycle rental Worli Seaface"]
+    }
+  ],
+
+  "coaching": {
+    "id": "coaching",
+    "path": "/cycling-coaching-mumbai",
+    "name": "Cycling Coaching",
+    "navLabel": "Coaching",
+    "h1": "Learn Cycling with a Personal Coach at Worli Seaface",
+    "tagline": "Patient, one-to-one and small-group cycling lessons on the safe, traffic-free Worli Promenade.",
+    "intro": "Whether you have never touched a pedal or want to ride with confidence in a group, our coach trains kids, teens and adults right at Worli Seaface. Lessons are paced to you, built around safety and designed to get you riding on your own - fast.",
+    "coach": {
+      "name": "PedalPro Head Coach",
+      "role": "Lead Cycling Coach, PedalPro Cycling",
+      "phone": "+919920455722",
+      "phoneDisplay": "+91 99204 55722",
+      "whatsapp": "919920455722",
+      "email": "pentabhavesh@gmail.com",
+      "bio": "Our coach teaches balance, pedalling, braking, gear shifting and road sense step by step, using a calm, encouraging approach that works for nervous first-timers as well as returning riders.",
+      "_note": "Replace name, phone and bio with your coach's real details."
+    },
+    "programs": [
+      { "title": "Beginner Cycling", "icon": "Bike", "text": "Learn balance, pedalling, starting and stopping from zero - for kids and adults." },
+      { "title": "Kids & Teens", "icon": "Smile", "text": "A fun, safe and encouraging way for children to learn cycling with confidence." },
+      { "title": "Adult Learners", "icon": "UserRound", "text": "It is never too late. Private, judgement-free sessions at your own pace." },
+      { "title": "Gear & Road Skills", "icon": "Settings2", "text": "Gear shifting, braking control, turning, signalling and riding in a group." },
+      { "title": "Fitness Rides", "icon": "HeartPulse", "text": "Structured sunrise rides to build stamina, endurance and a healthy habit." },
+      { "title": "Group & Corporate Batches", "icon": "Users", "text": "Customised batches for schools, societies, friends and office teams." }
+    ],
+    "steps": [
+      { "title": "Message the coach", "text": "Tell us who is learning, age and your goal on WhatsApp." },
+      { "title": "Pick a slot", "text": "Choose a morning or evening session that suits you." },
+      { "title": "Learn on the promenade", "text": "Practise on a safe, open stretch with the coach beside you." },
+      { "title": "Ride independently", "text": "Graduate to confident solo and group rides." }
+    ],
+    "images": [
+      { "src": "/images/coaching1/coaching4.jpeg", "fallback": "/images/pedalpro-group-cycling-worli-promenade.jpg", "alt": "Cycling coach teaching students at Worli Seaface, Mumbai" },
+      { "src": "/images/coaching1/coaching11.jpeg", "fallback": "/images/red-cycles-on-rent-worli.jpg", "alt": "Cycling coaching session for beginners at Worli Promenade" },
+      { "src": "/images/coaching1/coaching2.jpeg", "fallback": "/images/cycle-rental-customers-worli-seaface.jpg", "alt": "Students learning to ride a bicycle with PedalPro coach" },
+      { "src": "/images/coaching1/coaching3.jpeg", "fallback": "/images/pedalpro-riders-night-ride-worli.jpg", "alt": "Group cycling class and ride practice in Worli, Mumbai" }
+    ],
+    "faqs": [
+      { "q": "Who can join cycling coaching at Worli Seaface?", "a": "Kids, teens and adults of any experience level - from complete beginners to riders who want to improve their skills or fitness." },
+      { "q": "How long does it take to learn cycling?", "a": "It depends on age and confidence. Many learners get balanced and pedalling within a few sessions. The coach will give you a realistic plan after your first class." },
+      { "q": "Do I need my own cycle for coaching?", "a": "No. You can rent a practice cycle from us - estimate the cost with the calculator on this page." },
+      { "q": "How do I book a coaching session or get the fee?", "a": "Call or WhatsApp the coach using the contact details on this page, or fill the enquiry form. Fees and batch timings are shared directly by the coach." },
+      { "q": "Where are the classes held?", "a": "Classes are held at Worli Seaface (Worli Promenade), Mumbai - a wide, open and safe stretch ideal for learning." }
+    ],
+    "keywords": ["cycling coaching Mumbai", "learn cycling Mumbai", "cycling classes for adults Mumbai", "cycling classes for kids Mumbai", "cycle training Worli", "cycling coach Worli Seaface", "teach cycling Mumbai", "beginner cycling lessons Mumbai"]
+  },
+
+  "home": {
+    "h1": "Cycle on Rent at Worli Promenade, Mumbai",
+    "faqs": [
+      { "q": "Where can I rent a cycle near Worli Promenade?", "a": "PedalPro Cycling rents gear, non-gear and electric cycles directly at Worli Seaface (Worli Promenade), Mumbai. We are open 24 hours." },
+      { "q": "What are the cycle rental rates at Worli Seaface?", "a": "Non-Gear: ₹250 (1 hr) / ₹350 (2 hrs). Gear: ₹300 (1 hr) / ₹500 (2 hrs). Electric (EV): ₹500 (1 hr) / ₹600 (2 hrs). Helmet and lock are included." },
+      { "q": "What documents do I need to rent a cycle?", "a": "Carry an original valid government ID (Aadhaar Card, Driving Licence or Passport). A college ID is accepted where applicable." },
+      { "q": "Are helmets?", "a": "Yes - protective helmets worth 100rs." },
+      { "q": "How does WhatsApp booking work?", "a": "Choose your cycle and duration in the calculator, tap 'Enquire on WhatsApp' and our team confirms availability and pick-up timing instantly." },
+      { "q": "Do you offer electric cycles and cycling coaching?", "a": "Yes. We have electric (EV) cycles from ₹500/hour and a dedicated cycling coach for kids, teens and adults - see the Electric Cycles and Coaching pages." },
+      { "q": "What are your timings?", "a": "We are open every day, {{hours}} - perfect for sunrise rides, evening sea-breeze rides and late-night cycling." }
+    ]
+  },
+
+  "rules": [
+    { "title": "Mandatory ID Verification", "text": "Original government ID is required at the time of cycle collection." },
+    { "title": "Punctual Return", "text": "Return cycles on time to keep rentals smooth for the next riders." },
+    { "title": "Ride Responsibility", "text": "Riders are responsible for safe riding and any accidental damage during the rental period." },
+    { "title": "Promenade Rules", "text": "Follow traffic signals and the pedestrian / cycling guidelines along Worli Seaface." }
+  ]
+}
